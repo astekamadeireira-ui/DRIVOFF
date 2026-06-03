@@ -1,0 +1,6 @@
+{
+  "name": "Google Drive Virtual Manager",
+  "description": "A sleek virtual workspace that manages, synchronizes, and automatically organizes Google Drive files using server-side Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
